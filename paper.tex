@@ -1,0 +1,294 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[hmargin=26mm,top=23mm,bottom=24mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,fontspec,unicode-math,microtype,booktabs}
+\usepackage[hidelinks]{hyperref}
+\setmainfont{Times New Roman}
+\setmathfont{texgyretermes-math.otf}
+\setlength{\parskip}{6bp}
+\setlength{\parindent}{1.25em}
+\setlength{\emergencystretch}{2em}
+\widowpenalty=6500 \clubpenalty=6500 \raggedbottom
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\proj}[1]{\lvert #1\rangle\langle #1\rvert}
+\newcommand{\Nat}{\mathbb N}
+\newcommand{\Rec}{\mathrm{Rec}}
+\newcommand{\Cantor}{2^{\Nat}}
+\newcommand{\pair}[2]{\langle #1,#2\rangle}
+\newcommand{\Nw}{\mathcal N}
+\newcommand{\Ba}{\mathcal B}
+\newcommand{\papertitle}[1]{\begin{center}
+{\fontsize{20bp}{24bp}\selectfont\bfseries #1\par}
+\vspace{5pt}{\large Zirun Nie\par}{\small Qiuzhen College, Tsinghua University\par}
+\par{\small 5 December 2026}\end{center}}
+\hypersetup{pdftitle={The least optical roughness of a pure state},pdfauthor={Zirun Nie},pdfkeywords={optical roughness, Lemos conjecture, coherent states, Wigner and Husimi functions, Gaussian diffusion},bookmarksnumbered=true}
+\begin{document}
+\fontsize{12bp}{19bp}\selectfont
+\papertitle{The least optical roughness of a pure state}
+\noindent\textbf{Abstract.}
+A coherent state has optical roughness $1/\sqrt6$. Lemos, Almeida, Amaral and Oliveira asked whether any pure one-mode state could do better. We prove that this is the minimum and that its translates exhaust the equality cases. The result holds at every positive Gaussian diffusion scale and for arbitrarily entangled inputs of any finite number of modes. We also compute the largest coefficient by which the pure-state bound can be improved using the probability of vacuum in the relative output of a balanced beam splitter. According to the scale, this coefficient is witnessed either by one photon or by a sequence of increasingly populated number states. The argument uses parity to turn the minimization over wavefunctions into a scalar comparison over even integers.
+
+\smallskip\noindent\textit{Keywords.} Optical roughness, Wigner and Husimi functions, coherent states, balanced beam splitter, Gaussian diffusion.
+
+\section{A minimum suggested by a coherent state}
+
+For the one-mode vacuum, in canonical coordinates $q,p$ with $\hbar=1$,
+the Wigner function is $W_0(q,p)=\pi^{-1}e^{-(q^2+p^2)}$ and the Husimi
+density is $H_0(q,p)=(2\pi)^{-1}e^{-(q^2+p^2)/2}$. Lemos et al.\
+defined the roughness of a state $\rho$ by
+\[
+ R(\rho)^2=2\pi\int_{\mathbb R^2}
+                \abs{W_\rho(q,p)-H_\rho(q,p)}^2\dd q\dd p .
+\]
+Integrating the two Gaussians gives $R_0^2=1/6$. Translating both functions
+in phase space gives the same value for every coherent state. On the
+basis of numerical evidence, the authors proposed that this is the minimum
+over all pure states \cite[Sec.~III.A, Eq.~(10)]{lemos}. Purity matters here.
+High-temperature thermal states have roughness tending to zero.
+
+For $d$ modes let $\mathcal F_d$ be bosonic Fock space over $\mathbb C^d$.
+We write $D(z)=\exp(\sum_j z_j a_j^\dagger-\bar z_j a_j)$ for the
+displacement operator and $\chi_\rho(z)=\Tr(\rho D(z))$ for the Weyl
+characteristic function. A coherent state is a displacement of the
+multimode vacuum. With $\dd\mu(z)=\dd^{2d}z/\pi^d$, the Weyl Plancherel
+identity gives $\int\abs{\chi_\rho}^2\dd\mu=\Tr(\rho^2)$. Smoothing a
+Wigner function to its Husimi density multiplies $\chi_\rho$ by
+$e^{-\abs z^2/2}$. Thus the roughness of
+\cite{lemos,fonseca} is $R_{1/2}$ in the family
+\begin{equation}\label{def}
+ R_t(\rho)^2=\int_{\mathbb C^d}\abs{\chi_\rho(z)}^2
+                   (1-e^{-t\abs z^2})^2\dd\mu(z),\qquad t>0.
+\end{equation}
+All these integrals are finite, even if the input has infinite mean energy.
+
+\begin{theorem}\label{main}
+For every normalized pure state of $d\ge1$ modes and every $t>0$,
+\begin{equation}\label{threshold}
+ R_t(\rho)^2\ \ge\ 1-\frac{2}{(1+t)^d}+\frac{1}{(1+2t)^d}.
+\end{equation}
+Equality holds exactly for coherent states. In particular the one-mode
+optical minimum is $1/\sqrt6$, and the squared optical minimum in $d$
+modes is $1-2(2/3)^d+2^{-d}$.
+\end{theorem}
+
+The diffusion interpretation and the multimode observable appear
+in \cite{fonseca}. Our argument uses the relation between a swap and
+relative-mode parity familiar from beam-splitter identities
+\cite{hertz}. The comparison that decides the minimum is between
+two diffusion scales, $t$ and $2t$.
+
+
+One photon provides a useful first test. Its Wigner function takes negative values near the origin. By contrast, a squeezed vacuum already has a nonnegative Wigner function, yet it need not be coherent. An argument that locates the minimizer by measuring Wigner negativity alone would miss this distinction. The useful observation here is that a second copy of the same state supplies an observable which vanishes exactly at coherent states. It is the probability of seeing \emph{any} photons in the difference output. Section~\ref{best} determines the precise price paid in roughness for that event.
+
+\section{Reading the two overlaps on one output port}
+
+Prepare the pure state $\ket\psi$ twice. On each pair of corresponding modes
+use a balanced beam splitter whose output coordinates are the sum and the
+difference of the inputs divided by $\sqrt2$. Let $\sigma_-$ be the reduced
+state of the $d$ difference modes. Displacing these modes by $\sqrt2 z$
+displaces the original inputs by $z$ and $-z$, respectively. Therefore
+\begin{equation}\label{relative}
+ \Tr\!\left(\sigma_-D(\sqrt2 z)\right)
+       =\chi_\rho(z)\chi_\rho(-z)=\abs{\chi_\rho(z)}^2 .
+\end{equation}
+Let $p_n$ be the probability of a \emph{total} of $n$ photons in the
+difference modes. Swapping the input copies sends the difference modes to
+their negatives and fixes the sum modes. Since $\ket\psi\otimes\ket\psi$
+is a $+1$ eigenvector of the swap, its output vector is supported on
+even total difference photon number. In particular $p_{2k+1}=0$.
+This uses no product assumption on the $d$ modes inside either copy.
+
+\begin{lemma}\label{overlap}
+For every $s>0$,
+\begin{equation}\label{mom}
+ I_s:=\int_{\mathbb C^d}\abs{\chi_\rho(z)}^2 e^{-s\abs z^2}\dd\mu(z)
+ =\frac1{(1+s)^d}\sum_{k=0}^\infty p_{2k}
+                       \left(\frac{s-1}{s+1}\right)^{2k}.
+\end{equation}
+The term of degree zero is one, also when $s=1$.
+\end{lemma}
+\begin{proof}
+For one mode the weak operator integral of
+$D(\sqrt2 z)e^{-s\abs z^2}$ against $\dd\mu$ is diagonal in the
+number basis by rotation invariance. Its $n$th diagonal element is
+\[
+ \int_0^\infty e^{-(1+s)u}L_n(2u)\dd u
+   =\frac{1}{1+s}\left(1-\frac{2}{1+s}\right)^n.
+\]
+Here $u=\abs z^2$ and
+$\langle n|D(\sqrt2 z)|n\rangle=e^{-u}L_n(2u)$; the last equality follows
+by integrating the finite expansion
+$L_n(2u)=\sum_{j=0}^n\binom nj(-2u)^j/j!$. The Gaussian weight is
+integrable and the displacements are unitary, so the weak integral
+is bounded and its trace against a density operator may be taken inside.
+In $d$ modes the integral factors, and the diagonal elements depend
+only on total photon number. Taking the expectation in \eqref{relative}
+and using even parity proves \eqref{mom}.
+\end{proof}
+
+\section{The spectral gap and the equality cases}\label{sec:gap}
+
+First set $t=1/2$. For a pure input, expanding \eqref{def} gives
+$R_{1/2}^2=1-2I_{1/2}+I_1$. At scale $s=1$, only the vacuum term of
+\eqref{mom} survives. Consequently,
+\[
+ R_{1/2}^2-\bigl[1-2(2/3)^d+2^{-d}\bigr]
+ =\sum_{k\ge1}p_{2k}
+           \left[2(2/3)^d(1-9^{-k})-2^{-d}\right].
+\]
+The bracket increases with $k$ and at $k=1$ is already positive for
+every $d\ge1$. For one mode this gives the quantitative form
+\begin{equation}\label{gap}
+ R_{1/2}^2-\tfrac16\ \ge\ \tfrac{37}{54}(1-p_0).
+\end{equation}
+The coefficient in \eqref{gap} is sharp. Two one-photon inputs give
+the output $(\ket{2,0}-\ket{0,2})/\sqrt2$, up to phase, so that
+$p_0=p_2=1/2$ and equality holds in \eqref{gap} for this example.
+There is a direct normalization check. For one photon,
+$\chi(z)=e^{-\abs z^2/2}(1-\abs z^2)$. Radial integration gives
+\[
+ I_s=\int_0^\infty e^{-(1+s)u}(1-u)^2\dd u
+ =\frac{1+s^2}{(1+s)^3}.
+\]
+This yields $R_{1/2}^2=55/108$ and an excess over vacuum of $37/108$,
+exactly the gap in \eqref{gap} times $1-p_0$.
+
+For arbitrary $t>0$, abbreviate
+\[
+ A=(1+t)^{-d},\quad B=(1+2t)^{-d},\qquad
+ x=\left(\frac{t-1}{t+1}\right)^2,\quad
+ y=\left(\frac{2t-1}{2t+1}\right)^2.
+\]
+The excess over the right side of \eqref{threshold} is the sum over
+$k\ge1$ of $p_{2k}[2A(1-x^k)-B(1-y^k)]$.
+If $y\ge x$ then $(1-y^k)/(1-x^k)\le1$. If $y<x$, factoring both
+differences and comparing the two geometric sums gives
+\[
+ \frac{1-y^k}{1-x^k}\le\frac{1-y}{1-x}
+                     =\frac{2(1+t)^2}{(1+2t)^2}.
+\]
+Both possible upper bounds are strictly smaller than
+$2A/B=2[(1+2t)/(1+t)]^d$. Every positive even occupation therefore
+contributes strictly positive excess. It follows at every scale that
+equality occurs exactly when $p_0=1$.
+
+\subsection*{Recognizing a minimizer}
+The probability $p_0$ has a direct single-copy interpretation. Let
+$Q_\psi(z)=\abs{\langle z|\psi\rangle}^2$ be the heterodyne density
+relative to $\dd\mu(z)$. Resolve the identity on the sum modes by
+coherent states $\ket w$. With the difference modes projected onto vacuum,
+the input bra associated with the output $\langle w,0|$ is the product of two
+coherent bras of amplitude $w/\sqrt2$. Consequently
+\[
+ p_0=\int_{\mathbb C^d}\abs{\langle w/\sqrt2|\psi\rangle}^4\dd\mu(w)
+     =2^d\int_{\mathbb C^d} Q_\psi(z)^2\dd\mu(z).
+\]
+Thus the deficit $1-p_0$ in \eqref{gap} can also be read from the
+one-copy heterodyne distribution.
+
+To identify this case without a moment assumption, represent $\ket\psi$ by
+its entire Bargmann function $F$ with norm one in the Gaussian Fock space.
+The two-copy wavefunction after the beam splitter is
+\[
+ F\big((u+v)/\sqrt2\big)F\big((u-v)/\sqrt2\big).
+\]
+Vacuum in all difference modes says that this product is independent
+of $v$; the equality of Bargmann functions holds everywhere by holomorphy.
+Changing variables gives $F(z)F(w)=F((z+w)/2)^2$ for all $z,w$.
+If $F(0)=0$, putting $w=0$ would force $F$ to vanish identically.
+Putting $w=0$ and then replacing $z$ by $z+w$ gives
+$F(z)F(w)=F(z+w)F(0)$. Differentiation in $w_j$ at zero now yields
+$\partial_jF(z)=[\partial_jF(0)/F(0)]F(z)$.
+Thus $F$ is a normalized exponential of a complex linear form, exactly
+the Bargmann function of a coherent state up to phase. Conversely, such an
+exponential drops its $v$ dependence at the output, so $p_0=1$.
+This proves Theorem~\ref{main}. \hfill$\square$
+
+
+\section{The optimal remainder at every scale}\label{best}
+
+The bound for $d=1$, $t=1/2$ compares two quantities that can be measured on separate copies of the input ensemble. The same comparison makes sense for every pair $(d,t)$. A strictly positive coefficient suffices to recognize the minimizers. Finding the \emph{largest} coefficient also locates the part of the relative spectrum where the bound can be approached.
+
+\begin{theorem}\label{sharp}
+Fix $d\ge1$ and $t>0$. Use $A,B,x,y$ from Section~\ref{sec:gap}, and put $E=1-2A+B$. Among all normalized pure $d$-mode states, the largest constant $C_{d,t}$ such that
+\[
+      R_t^2-E\ \ge\ C_{d,t}(1-p_0)
+\]
+is positive and equals
+\[
+ C_{d,t}=\min\!\left\{2A(1-x)-B(1-y),\ 2A-B\right\}.
+\]
+Here $p_0$ is the vacuum probability for the difference output of the two-copy experiment.
+\end{theorem}
+
+\begin{proof}
+For $k\ge1$ put $g_k=2A(1-x^k)-B(1-y^k)$. For $p_0<1$ the ratio in question is a weighted mean of the $g_k$, with weights $p_{2k}/(1-p_0)$. The differences are
+\[
+         g_{k+1}-g_k=2A(1-x)x^k-B(1-y)y^k .
+\]
+We have $0\le x,y<1$ and $2A(1-x)>B(1-y)$, by the comparison in Section~\ref{sec:gap}. If $y\le x$, every difference is nonnegative. If $x<y$, division by $y^k$ gives a nonincreasing sequence, so the differences can change sign only from positive to negative. In either case
+\[
+ \inf_{k\ge1}g_k=\min\{g_1,\lim_{k\to\infty}g_k\}
+                =\min\{g_1,2A-B\}.
+\]
+Both candidates are positive. At this point the lower estimate holds, but the $p_{2k}$ are constrained by their origin in two identical copies. We must still realize the two candidates using physical inputs.
+
+For the first, put one photon in the first mode and vacuum in all other modes. The only nonvacuum relative occupation is two photons, so the ratio is exactly $g_1$. For the second, put $n$ photons in the first mode of each copy and let $n$ tend to infinity. In terms of output creation operators $a^\dagger_+,a^\dagger_-$ for that pair, the output vector is
+\[
+ \frac{\big((a^\dagger_+)^2-(a^\dagger_-)^2\big)^n}{2^n n!}\ket{0,0}.
+\]
+Expanding the power and normalizing each output number vector gives
+\[
+ p_{2k}^{(n)}
+  =4^{-n}\binom{2k}{k}\binom{2(n-k)}{n-k},
+ \qquad 0\le k\le n .
+\]
+For every fixed $k$ this tends to zero, since $\binom{2m}{m}4^{-m}\sim(\pi m)^{-1/2}$. In particular $p_0^{(n)}\to0$. Given $\epsilon>0$, choose $K$ so that $\lvert g_k-(2A-B)\rvert<\epsilon$ for $k>K$. The finitely many weights with $1\le k\le K$ tend to zero, and the total weight of the rest tends to one. The ratio therefore tends to $2A-B$. This proves optimality over pure inputs.
+\end{proof}
+
+At the optical scale $t=1/2$, we have $y=0$ and $x=1/9$. The first candidate wins, giving
+\[
+       C_{d,1/2}=\frac{16}{9}\left(\frac23\right)^d-2^{-d}.
+\]
+At $t=1$, $x=0$ and $y=1/9$. Then $g_k=2A-B+By^k$ is strictly above its limit at every finite $k$. No pure state with $p_0<1$ attains this second ratio, although the number-state sequence just constructed approaches it. In both cases the minimizers of $R_t$ itself are the coherent states.
+
+\section{What purity supplies}
+
+The swap argument is sensitive to the preparation. A tensor square of a pure vector lies entirely in the symmetric sector. The density operator $\rho\otimes\rho$ for a mixed state commutes with the swap, but it may assign mass to both sectors. The lower bound in Theorem~\ref{main} can fail by an arbitrarily large fraction as soon as mixed inputs are admitted.
+
+For example, take $d$ independent thermal modes, each of mean occupation $m$. Their characteristic function is $\exp[-(m+1/2)|z|^2]$. Direct integration in \eqref{def} gives
+\[
+ R_t^2=(2m+1)^{-d}-2(2m+1+t)^{-d}+(2m+1+2t)^{-d}.
+\]
+The three terms tend to zero as $m\to\infty$. On the pure side of the distinction, even a state of infinite mean energy is covered, since Weyl Plancherel and the bounded Gaussian integral require only a unit vector.
+
+\section*{Contributions}
+I set mathematical physics as a priority for this project and chose to develop this result as an independent paper. I asked that the original conjecture, the scope of the new theorems, and their relation to previous work be made explicit, and specified the presentation of the manuscript. Astra (OpenAI) developed the two-copy argument, the spectral estimates and the proofs, and helped write and typeset the paper.
+
+\begin{thebibliography}{9}\raggedright
+\bibitem{lemos} H.\ C.\ F.\ Lemos, A.\ C.\ L.\ Almeida, B.\ Amaral and
+A.\ C.\ Oliveira, Roughness as classicality indicator of a quantum state,
+\emph{Phys.\ Lett.\ A} \textbf{382} (2018), 823--836.
+\href{https://doi.org/10.1016/j.physleta.2018.01.023}{doi:10.1016/j.physleta.2018.01.023}.
+\bibitem{fonseca} K.\ M.\ Fonseca-Romero, M.\ Reis and A.\ C.\ Oliveira,
+Quantum roughness as sensitivity to diffusion noise: Quantifying
+non-classicality of multi-mode systems, \emph{Phys.\ Lett.\ A}
+\textbf{486} (2023), 129097.
+\href{https://doi.org/10.1016/j.physleta.2023.129097}{doi:10.1016/j.physleta.2023.129097}.
+\bibitem{hertz} A.\ Hertz, N.\ Lupu-Gladstein, K.\ Heshami and
+A.\ Z.\ Goldberg, Equalities and inequalities from entanglement, loss, and
+beam splitters, \emph{Quantum Stud.: Math.\ Found.} \textbf{13}
+(2026), 34. \href{https://arxiv.org/abs/2501.02047}{arXiv:2501.02047}.
+\end{thebibliography}
+\end{document}
+
