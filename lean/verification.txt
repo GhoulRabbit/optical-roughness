@@ -1,0 +1,106 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+All local modules rebuilt in an empty object directory.
+Dependency and toolchain pins are in lakefile.toml and lean-toolchain.
+Compiler option: -DwarningAsError=true
+
+OpticalAngular.lean  SHA-256 43e835fcdb377be1782ffec0fcdb302730f6e64dd322ba3fd9a5f696ae8d2ac1
+  OpticalRoughness.hasSum_angularCoeffs [Classical.choice, Quot.sound, propext]
+  OpticalRoughness.angular_parseval_dilation [Classical.choice, Quot.sound, propext]
+OpticalAngularPolynomial.lean  SHA-256 ab23a95f5d70df537929d0d3594094832ea3da7fbec75fa03908ea6f7f2d5dbc
+  OpticalRoughness.angular_even_polynomial [Classical.choice, Quot.sound, propext]
+OpticalBargmann.lean  SHA-256 a5005842e7a644439481c25e838134192dff417e275070102ee29f33586be212
+  OpticalRoughness.difference_port_iff_midpoint [Classical.choice, Quot.sound, propext]
+  OpticalRoughness.difference_port_iff_exponential [Classical.choice, Quot.sound, propext]
+OpticalDiffusion.lean  SHA-256 a24113b6f84b3226821ceefa2e15483b91f5a4f8a7c91079e98034758c390ca9
+  OpticalRoughness.gaussian_weyl_dilation [Classical.choice, Quot.sound, propext]
+OpticalDisplacedNorm.lean  SHA-256 b72177410c979707c5d65e24e7467d3b9a1f0ba084b3c3624e26720a876b5280
+  OpticalRoughness.difference_displaced_mass [Classical.choice, Quot.sound, propext]
+  OpticalRoughness.displacement_product_bound [Classical.choice, Quot.sound, propext]
+OpticalEnergy.lean  SHA-256 415f1072e90403c52b14cb31a96abc914a63e99b2d977ad0173c4e5ea052dcfa
+  OpticalRoughness.energy_damped_integrable [Classical.choice, Quot.sound, propext]
+OpticalFormalization.lean  SHA-256 72abf7c9a44e28362cf002936747f28d41ce77e526898c7f0f55f9328f5abf03
+  OpticalRoughness.physical_roughness_minimum [Classical.choice, Quot.sound, propext]
+  OpticalRoughness.physical_optimal_remainder [Classical.choice, Quot.sound, propext]
+OpticalGaussian.lean  SHA-256 49707264a631be728e4913772c8cf1886cf55a9762a1d67c93b1966ff64bc24e
+  OpticalRoughness.balanced_gaussian_preserving [Classical.choice, Quot.sound, propext]
+OpticalGaussianMoments.lean  SHA-256 958a31ef8f53c27fc724f211a951ad714f307d36514b780fb1ddfebe0754786e
+  OpticalRoughness.coordinate_gaussian_moment [Classical.choice, Quot.sound, propext]
+OpticalLaguerre.lean  SHA-256 17c7583f3b688e6d7ed5a56e05636ade1b0e4f047f12fafdaab245bb494547c7
+  OpticalRoughness.laguerre_laplace [Classical.choice, Quot.sound, propext]
+  OpticalRoughness.displacement_radial_coefficient [Classical.choice, Quot.sound, propext]
+OpticalMean.lean  SHA-256 4d54f83526bbafb0dfd0dd0c014a97bde9cfae3d8f5d39347075402fba9dce5a
+  OpticalRoughness.gaussian_mean_entire [Classical.choice, Quot.sound, propext]
+OpticalNormLimit.lean  SHA-256 8eaee63083ffc759c3ccae86b65257f5a43d0fa1b433d5808e891020d1312477
+  OpticalRoughness.normalized_integral_of_damped [Classical.choice, Quot.sound, propext]
+  OpticalRoughness.diffusion_overlap_limit [Classical.choice, Quot.sound, propext]
+OpticalNumberPolynomial.lean  SHA-256 22e3c59505f288613ebdda2f80e604f1f43c21cd18741a8f44849cfa4ccb154b
+  OpticalRoughness.numberState_entire [Classical.choice, Quot.sound, propext]
+  OpticalRoughness.number_angular_coefficient [Classical.choice, Quot.sound, propext]
+OpticalNumberTail.lean  SHA-256 a94fe730fddb682547a73f9c9a9bcfabc19edfeca77de62db05dab3a644f75d8
+  OpticalRoughness.central_weight_tends_zero [Classical.choice, Quot.sound, propext]
+  OpticalRoughness.number_prob_escape [Classical.choice, Quot.sound, propext]
+  OpticalRoughness.escaping_overlap [Classical.choice, Quot.sound, propext]
+OpticalNumberWeights.lean  SHA-256 530b2c3b8a8f943017d6643dc3f56c4e7d611a7fec77a532d0d38241c1e9d598
+  OpticalRoughness.numberState_unit [Classical.choice, Quot.sound, propext]
+  OpticalRoughness.physical_number_prob [Classical.choice, Quot.sound, propext]
+OpticalOverlaps.lean  SHA-256 6e2781b63cb82b97939fc0798201e4844478c0e6ead09d65aa7030ef6e64359f
+  OpticalRoughness.overlap_excess [Classical.choice, Quot.sound, propext]
+  OpticalRoughness.overlap_minimum_iff [Classical.choice, Quot.sound, propext]
+  OpticalRoughness.one_mode_overlap_stability [Classical.choice, Quot.sound, propext]
+OpticalPhotonWeights.lean  SHA-256 026766eefbcf780995e5121a71762cc52ebf83ef479e7cdfd7fffa749bd50172
+  OpticalRoughness.photon_weights_total [Classical.choice, Quot.sound, propext]
+  OpticalRoughness.photon_dilation_series [Classical.choice, Quot.sound, propext]
+OpticalPhysicalMinimum.lean  SHA-256 3370ff75e31bad7f7deaf1cf350fbb75a11fc1ce1b600d529e06820f5016095f
+  OpticalRoughness.pure_characteristic_unit [Classical.choice, Quot.sound, propext]
+  OpticalRoughness.physical_roughness_minimum [Classical.choice, Quot.sound, propext]
+  OpticalRoughness.physical_one_mode_stability [Classical.choice, Quot.sound, propext]
+OpticalPhysicalSharp.lean  SHA-256 65a55aca0680bb98eb4ec92b0c72472d83286a76b47f08015f918a3a054c0b56
+  OpticalRoughness.one_photon_excess [Classical.choice, Quot.sound, propext]
+  OpticalRoughness.number_state_excess_limit [Classical.choice, Quot.sound, propext]
+  OpticalRoughness.physical_optimal_remainder [Classical.choice, Quot.sound, propext]
+OpticalPhysicalSpectrum.lean  SHA-256 ef736df72b1725fc9e555a35941eef43352eea38f77b1e2bc99b54fb51248080
+  OpticalRoughness.normalized_even_photons [Classical.choice, Quot.sound, propext]
+  OpticalRoughness.physical_photon_spectrum [Classical.choice, Quot.sound, propext]
+OpticalPureState.lean  SHA-256 d4f65434d2b7194a11265160d152b31cf39402bc262d53b727838b285b77d63c
+  OpticalRoughness.normalized_split_pair [Classical.choice, Quot.sound, propext]
+  OpticalRoughness.pure_vacuum_iff_coherent [Classical.choice, Quot.sound, propext]
+OpticalRays.lean  SHA-256 92c2b74040e9303c1c7310508c684eccf72ea5bc76068247abd0e1debdbe63b1
+  OpticalRoughness.angular_evaluation_bound [Classical.choice, Quot.sound, propext]
+  OpticalRoughness.angular_even_odd_vanish [Classical.choice, Quot.sound, propext]
+OpticalReadouts.lean  SHA-256 4962f326aee6adb8605b02a12f91b53243a16c55697554f759448464883f865e
+  OpticalRoughness.vacuum_heterodyne [Classical.choice, Quot.sound, propext]
+  OpticalRoughness.optical_gap_closed_form [Classical.choice, Quot.sound, propext]
+  OpticalRoughness.optical_one_mode_minimum [Classical.choice, Quot.sound, propext]
+OpticalReproducing.lean  SHA-256 c765b76bf685f15c60bca45f67403ce1ffda64ee360b6bfddf9c1073223bc1fa
+  OpticalRoughness.gaussian_reproducing [Classical.choice, Quot.sound, propext]
+OpticalRotation.lean  SHA-256 94070d16da28f6fdfe4fa0bbbfa880d74346f721cae09d62737dacd113425e3d
+  OpticalRoughness.relative_rotation_average [Classical.choice, Quot.sound, propext]
+OpticalRoughness.lean  SHA-256 f0cf4b8d20959c67a0086daab8ee62d867fb60996e7f358bbf9463c4945de21c
+  OpticalRoughness.spectral_gap_pos [Classical.choice, Quot.sound, propext]
+  OpticalRoughness.optical_gap_lower_bound [Classical.choice, Quot.sound, propext]
+  OpticalRoughness.optical_gap_at_two_photons [Classical.choice, Quot.sound, propext]
+OpticalSharpSpectrum.lean  SHA-256 025cdb132d2bd3d45deece5977c2f24b25269bd8c646e4204543d6f19a83ca65
+  OpticalRoughness.sharp_even_spectrum [Classical.choice, Quot.sound, propext]
+OpticalSpectrum.lean  SHA-256 fb80f51bb8924825aee0dd91c4f21931f19213b32fc4ae06876c32fb16f3a160
+  OpticalRoughness.spectral_minimum_iff_vacuum [Classical.choice, Quot.sound, propext]
+  OpticalRoughness.optical_probability_gap [Classical.choice, Quot.sound, propext]
+OpticalStability.lean  SHA-256 4b10fd4baa8a33e70a0db37e8202a15b094a905ce85d9748cb1677f42b8c1538
+  OpticalRoughness.optimal_gap_pos [Classical.choice, Quot.sound, propext]
+  OpticalRoughness.physical_stability_general [Classical.choice, Quot.sound, propext]
+  OpticalRoughness.unit_scale_strict [Classical.choice, Quot.sound, propext]
+OpticalTwoCopy.lean  SHA-256 a680cc247ab7ccac97a2cf84690a19511c05174d0f97bdcb814955bd56b8787b
+  OpticalRoughness.difference_characteristic_two_copies [Classical.choice, Quot.sound, propext]
+OpticalVacuum.lean  SHA-256 e3f32cf7babd9c05568eb5f4505d48c9f0605a5c7e80c92ad2b93e81121436de
+  OpticalRoughness.vacuum_iff_independent [Classical.choice, Quot.sound, propext]
+  OpticalRoughness.split_vacuum_iff_exponential [Classical.choice, Quot.sound, propext]
+OpticalWeak.lean  SHA-256 a9e3dc4d17642b2c0c4189ad7ea5ba657c02f2e9263a52faad1ccab4f8314438
+  OpticalRoughness.weak_difference_dilation [Classical.choice, Quot.sound, propext]
+  OpticalRoughness.physical_diffusion_as_dilation [Classical.choice, Quot.sound, propext]
+OpticalWeyl.lean  SHA-256 2b3828c9ff589d4ee67dc97b67347b77df4631ff3fa0e60b54203706b81fe76f
+  OpticalRoughness.weyl_pairing_preserved [Classical.choice, Quot.sound, propext]
+  OpticalRoughness.characteristic_neg [Classical.choice, Quot.sound, propext]
+OpticalZeroSector.lean  SHA-256 2e14ff1feaa9ac7ff32b37a947bf80e9df22205bb875ecf01d9aa165ca933b5d
+  OpticalRoughness.zero_sector_is_vacuum [Classical.choice, Quot.sound, propext]
+
+34 local modules passed.
+Exit status 0.
