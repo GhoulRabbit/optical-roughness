@@ -1,0 +1,6 @@
+*.lean text eol=lf
+*.toml text eol=lf
+*.py text eol=lf
+lean/lean-toolchain text eol=lf
+lean/verification.txt text eol=lf
+*.pdf binary

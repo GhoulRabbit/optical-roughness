@@ -30,7 +30,7 @@
 \newcommand{\papertitle}[1]{\begin{center}
 {\fontsize{20bp}{24bp}\selectfont\bfseries #1\par}
 \vspace{5pt}{\large Zirun Nie\par}{\small Qiuzhen College, Tsinghua University\par}
-\par{\small 5 December 2026}\end{center}}
+\par{\small Version 2, 10 December 2026\quad (first posted 5 December 2026)}\end{center}}
 \hypersetup{pdftitle={The least optical roughness of a pure state},pdfauthor={Zirun Nie},pdfkeywords={optical roughness, Lemos conjecture, coherent states, Wigner and Husimi functions, Gaussian diffusion},bookmarksnumbered=true}
 \begin{document}
 \fontsize{12bp}{19bp}\selectfont
@@ -272,8 +272,10 @@ For example, take $d$ independent thermal modes, each of mean occupation $m$. Th
 \]
 The three terms tend to zero as $m\to\infty$. On the pure side of the distinction, even a state of infinite mean energy is covered, since Weyl Plancherel and the bounded Gaussian integral require only a unit vector.
 
-\section*{Contributions}
-I set mathematical physics as a priority for this project and chose to develop this result as an independent paper. I asked that the original conjecture, the scope of the new theorems, and their relation to previous work be made explicit, and specified the presentation of the manuscript. Astra (OpenAI) developed the two-copy argument, the spectral estimates and the proofs, and helped write and typeset the paper.
+\noindent\textit{Formal verification.} The \href{https://github.com/GhoulRabbit/optical-roughness/tree/v2/lean}{companion Lean development} proves Theorems~\ref{main} and~\ref{sharp} for entire Bargmann functions of unit Gaussian norm. It derives the photon weights from the Weyl integral, identifies the zero level with the relative-vacuum projection, and verifies both number-state witnesses for sharpness.
+
+\section*{Acknowledgment}
+I chose mathematical physics as a project priority and set the scope and presentation of this paper. Astra (OpenAI) developed the two-copy construction, derived the spectral estimates and their sharpness, helped write and typeset the manuscript, and formalized and checked both main theorems in Lean~4.
 
 \begin{thebibliography}{9}\raggedright
 \bibitem{lemos} H.\ C.\ F.\ Lemos, A.\ C.\ L.\ Almeida, B.\ Amaral and

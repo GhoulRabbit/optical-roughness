@@ -1,8 +1,8 @@
 # The least optical roughness of a pure state
 
-Zirun Nie · Qiuzhen College, Tsinghua University · 2026-12-05
+Zirun Nie · Qiuzhen College, Tsinghua University · Version 2, 2026-12-10. First posted 2026-12-05.
 
-[Article page](https://ghoulrabbit.github.io/optical-roughness/) · [Read the paper (PDF)](paper.pdf) · [TeX source](paper.tex)
+[Article page](https://ghoulrabbit.github.io/optical-roughness/) · [Read the paper (PDF)](paper.pdf) · [TeX source](paper.tex) · [Lean proofs and verification](lean/) · [First version](https://github.com/GhoulRabbit/optical-roughness/blob/832e95d1b70b223caa1ec1a18767157ebb30be5a/paper.pdf)
 
 ## What is the minimum Wigner–Husimi roughness of a pure optical state? Are coherent states its only minimizers?
 
@@ -16,4 +16,4 @@ For one mode at the optical diffusion scale the minimum is 1/√6 and precisely 
 
 **Subject areas** · Quantum optics · continuous-variable quantum information · phase-space representations
 
-**Citation** · Zirun Nie, *The least optical roughness of a pure state*, preprint, 2026. [Article](https://ghoulrabbit.github.io/optical-roughness/) · [Citation file](CITATION.cff).
+**Citation** · Zirun Nie, *The least optical roughness of a pure state*, version 2, 10 December 2026. [Versioned source](https://github.com/GhoulRabbit/optical-roughness/tree/v2) · [Citation file](CITATION.cff).
