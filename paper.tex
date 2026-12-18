@@ -1,13 +1,10 @@
 \documentclass[12pt,a4paper]{article}
-\usepackage[hmargin=26mm,top=23mm,bottom=24mm]{geometry}
+\usepackage[hmargin=27mm,top=23mm,bottom=25mm]{geometry}
 \usepackage{amsmath,amssymb,amsthm,mathtools,fontspec,unicode-math,microtype,booktabs}
 \usepackage[hidelinks]{hyperref}
 \setmainfont{Times New Roman}
 \setmathfont{texgyretermes-math.otf}
-\setlength{\parskip}{6bp}
-\setlength{\parindent}{1.25em}
 \setlength{\emergencystretch}{2em}
-\widowpenalty=6500 \clubpenalty=6500 \raggedbottom
 \numberwithin{equation}{section}
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{proposition}[theorem]{Proposition}
@@ -27,14 +24,20 @@
 \newcommand{\pair}[2]{\langle #1,#2\rangle}
 \newcommand{\Nw}{\mathcal N}
 \newcommand{\Ba}{\mathcal B}
-\newcommand{\papertitle}[1]{\begin{center}
-{\fontsize{20bp}{24bp}\selectfont\bfseries #1\par}
-\vspace{5pt}{\large Zirun Nie\par}{\small Qiuzhen College, Tsinghua University\par}
-\par{\small Version 2, 10 December 2026\quad (first posted 5 December 2026)}\end{center}}
 \hypersetup{pdftitle={The least optical roughness of a pure state},pdfauthor={Zirun Nie},pdfkeywords={optical roughness, Lemos conjecture, coherent states, Wigner and Husimi functions, Gaussian diffusion},bookmarksnumbered=true}
+\setlength{\parskip}{6bp}
+\setlength{\parindent}{1.15em}
+\raggedbottom
+\widowpenalty=6500
+\clubpenalty=6500
+\AtBeginDocument{\fontsize{12bp}{19bp}\selectfont}
 \begin{document}
-\fontsize{12bp}{19bp}\selectfont
-\papertitle{The least optical roughness of a pure state}
+\begin{center}
+{\fontsize{19bp}{23bp}\selectfont\bfseries The least optical roughness of a pure state\par}
+\vspace{6pt}{\large Zirun Nie\par}
+{\small Qiuzhen College, Tsinghua University\par}
+\vspace{3pt}Version 2.0, 10 December 2026\quad (first posted 5 December 2026)
+\end{center}
 \noindent\textbf{Abstract.}
 A coherent state has optical roughness $1/\sqrt6$. Lemos, Almeida, Amaral and Oliveira asked whether any pure one-mode state could do better. We prove that this is the minimum and that its translates exhaust the equality cases. The result holds at every positive Gaussian diffusion scale and for arbitrarily entangled inputs of any finite number of modes. We also compute the largest coefficient by which the pure-state bound can be improved using the probability of vacuum in the relative output of a balanced beam splitter. According to the scale, this coefficient is witnessed either by one photon or by a sequence of increasingly populated number states. The argument uses parity to turn the minimization over wavefunctions into a scalar comparison over even integers.
 
@@ -293,4 +296,3 @@ beam splitters, \emph{Quantum Stud.: Math.\ Found.} \textbf{13}
 (2026), 34. \href{https://arxiv.org/abs/2501.02047}{arXiv:2501.02047}.
 \end{thebibliography}
 \end{document}
-
