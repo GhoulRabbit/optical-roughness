@@ -43,7 +43,7 @@ A coherent state has optical roughness $1/\sqrt6$. Lemos, Almeida, Amaral and Ol
 
 \smallskip\noindent\textit{Keywords.} Optical roughness, Wigner and Husimi functions, coherent states, balanced beam splitter, Gaussian diffusion.
 
-\section{A minimum suggested by a coherent state}
+\section{Optical roughness and coherent states}
 
 For the one-mode vacuum, in canonical coordinates $q,p$ with $\hbar=1$,
 the Wigner function is $W_0(q,p)=\pi^{-1}e^{-(q^2+p^2)}$ and the Husimi
@@ -93,7 +93,7 @@ two diffusion scales, $t$ and $2t$.
 
 One photon provides a useful first test. Its Wigner function takes negative values near the origin. By contrast, a squeezed vacuum already has a nonnegative Wigner function, yet it need not be coherent. An argument that locates the minimizer by measuring Wigner negativity alone would miss this distinction. The useful observation here is that a second copy of the same state supplies an observable which vanishes exactly at coherent states. It is the probability of seeing \emph{any} photons in the difference output. Section~\ref{best} determines the precise price paid in roughness for that event.
 
-\section{Reading the two overlaps on one output port}
+\section{Two overlap measurements at a single output port}
 
 Prepare the pure state $\ket\psi$ twice. On each pair of corresponding modes
 use a balanced beam splitter whose output coordinates are the sum and the
@@ -185,7 +185,7 @@ $2A/B=2[(1+2t)/(1+t)]^d$. Every positive even occupation therefore
 contributes strictly positive excess. It follows at every scale that
 equality occurs exactly when $p_0=1$.
 
-\subsection*{Recognizing a minimizer}
+\subsection*{Characterization of minimizers}
 The probability $p_0$ has a direct single-copy interpretation. Let
 $Q_\psi(z)=\abs{\langle z|\psi\rangle}^2$ be the heterodyne density
 relative to $\dd\mu(z)$. Resolve the identity on the sum modes by
@@ -265,7 +265,7 @@ At the optical scale $t=1/2$, we have $y=0$ and $x=1/9$. The first candidate win
 \]
 At $t=1$, $x=0$ and $y=1/9$. Then $g_k=2A-B+By^k$ is strictly above its limit at every finite $k$. No pure state with $p_0<1$ attains this second ratio, although the number-state sequence just constructed approaches it. In both cases the minimizers of $R_t$ itself are the coherent states.
 
-\section{What purity supplies}
+\section{Purity and the symmetric subspace}
 
 The swap argument is sensitive to the preparation. A tensor square of a pure vector lies entirely in the symmetric sector. The density operator $\rho\otimes\rho$ for a mixed state commutes with the swap, but it may assign mass to both sectors. The lower bound in Theorem~\ref{main} can fail by an arbitrarily large fraction as soon as mixed inputs are admitted.
 
@@ -278,7 +278,7 @@ The three terms tend to zero as $m\to\infty$. On the pure side of the distinctio
 \noindent\textit{Formal verification.} The \href{https://github.com/GhoulRabbit/optical-roughness/tree/v2/lean}{companion Lean development} proves Theorems~\ref{main} and~\ref{sharp} for entire Bargmann functions of unit Gaussian norm. It derives the photon weights from the Weyl integral, identifies the zero level with the relative-vacuum projection, and verifies both number-state witnesses for sharpness.
 
 \section*{Acknowledgment}
-I chose mathematical physics as a project priority and set the scope and presentation of this paper. Astra (OpenAI) developed the two-copy construction, derived the spectral estimates and their sharpness, helped write and typeset the manuscript, and formalized and checked both main theorems in Lean~4.
+I chose mathematical physics as a project priority and set the scope and presentation of this paper. Astra, an AI assistant from OpenAI, developed the two-copy construction, derived the spectral estimates and their sharpness, helped write and typeset the manuscript, and formalized and checked both main theorems in Lean~4.
 
 \begin{thebibliography}{9}\raggedright
 \bibitem{lemos} H.\ C.\ F.\ Lemos, A.\ C.\ L.\ Almeida, B.\ Amaral and
